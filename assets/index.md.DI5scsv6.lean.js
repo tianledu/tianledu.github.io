@@ -283,6 +283,17 @@ const _sfc_main$1 = {
         ]
       },
       {
+        title: "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement",
+        networkName: "ATP",
+        authors: "<strong>Tianle Du</strong><sup>†</sup>, Mingjia Li<sup>†</sup>, Hainuo Wang, Xiaojie Guo*",
+        venueShort: "AAAI 2027",
+        image: atpImage,
+        links: [
+          { label: "Paper", href: "https://arxiv.org/pdf/2603.15472" },
+          { label: "Project", href: "https://tianledu.github.io/ATP/" }
+        ]
+      },
+      {
         title: "On the Global Photometric Alignment for Low-Level Vision",
         networkName: "PALoss",
         authors: "Mingjia Li<sup>†</sup>, <strong>Tianle Du</strong><sup>†</sup>, Hainuo Wang, Qiming Hu, Xiaojie Guo*",
@@ -290,17 +301,6 @@ const _sfc_main$1 = {
         image: palImage,
         links: [
           { label: "Paper", href: "https://arxiv.org/pdf/2604.08172" }
-        ]
-      },
-      {
-        title: "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement",
-        networkName: "ATP",
-        authors: "<strong>Tianle Du</strong><sup>†</sup>, Mingjia Li<sup>†</sup>, Hainuo Wang, Xiaojie Guo*",
-        venueShort: "AAAI 2026",
-        image: atpImage,
-        links: [
-          { label: "Paper", href: "https://arxiv.org/pdf/2603.15472" },
-          { label: "Project", href: "https://tianledu.github.io/ATP/" }
         ]
       },
       {
@@ -399,15 +399,15 @@ const _sfc_main$1 = {
     };
   }
 };
-const PaperListPage = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-393bd8c1"]]);
-const __pageData = JSON.parse('{"title":"","description":"","frontmatter":{"layout":"home","hero":{"name":"缝合算法的HD_Swag","text":"灵魂和身体都要在路上","tagline":"代码🤖|健身💪|旅行🌍|摄影📷|篮球🏀|游戏🎮","image":{"src":"/logo.png","alt":"史迪仔"},"actions":[{"theme":"brand","text":"Start","link":"#about-me"},{"theme":"alt","text":"Experiences","link":"#my-background"},{"theme":"alt","text":"Publications","link":"#my-papers"},{"theme":"alt","text":"Competitions","link":"#my-competitions"}]}},"headers":[],"relativePath":"index.md","filePath":"index.md","lastUpdatedText":"2026-12-01 22:36:03"}');
+const PaperListPage = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-7602405a"]]);
+const __pageData = JSON.parse('{"title":"","description":"","frontmatter":{"layout":"home","hero":{"name":"缝合算法的HD_Swag","text":"灵魂和身体都要在路上","tagline":"代码🤖|健身💪|旅行🌍|摄影📷|篮球🏀|游戏🎮","image":{"src":"/logo.png","alt":"史迪仔"},"actions":[{"theme":"brand","text":"Start","link":"#about-me"},{"theme":"alt","text":"Experiences","link":"#my-background"},{"theme":"alt","text":"Publications","link":"#my-papers"},{"theme":"alt","text":"Competitions","link":"#my-competitions"}]}},"headers":[],"relativePath":"index.md","filePath":"index.md","lastUpdatedText":"2026-12-01 22:41:25"}');
 const __default__ = { name: "index.md" };
 const _sfc_main = /* @__PURE__ */ Object.assign(__default__, {
   setup(__props) {
     return (_ctx, _cache) => {
       const _component_AutoLastUpdated = resolveComponent("AutoLastUpdated");
       return openBlock(), createElementBlock("div", null, [
-        _cache[0] || (_cache[0] = createStaticVNode('<h2 id="about-me" class="home-section-title">🪪 About me</h2><div class="language- vp-adaptive-theme"><button title="Copy Code" class="copy"></button><span class="lang"></span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0"><code><span class="line"><span>追风赶月莫停留，平芜尽处是春山</span></span></code></pre></div><p>Welcome to my blog! I am <code>Tianle Du</code>, a master&#39;s student at the School of Software Engineering, <code>Tianjin University</code>. Under the supervision of <a href="https://sites.google.com/view/xjguo" target="_blank" rel="noreferrer">Prof. Xiaojie Guo</a>, my research focuses on Computer Vision, with a particular emphasis on Low-Light Image Enhancement and 3D Reconstruction.</p>', 3)),
+        _cache[0] || (_cache[0] = createStaticVNode("", 3)),
         createVNode(HomeProfileIntro),
         _cache[1] || (_cache[1] = createBaseVNode("h2", {
           id: "my-background",
